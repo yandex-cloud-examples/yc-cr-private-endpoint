@@ -25,12 +25,12 @@ While deploying this solution, you will be creating the following components in 
 | `cr-nlb` | Internal network load balancer accepting traffic to Container Registry. The load balancer accepts TCP traffic with destination port 443 and distributes it across resources (VMs) in a target group. |
 | `nat-group` | Load balancer target group with VMs that have the NAT function enabled. |
 | `s3-nlb` | Internal network load balancer accepting traffic to Object Storage. The load balancer accepts TCP traffic with destination port 443 and distributes it across resources (VMs) in a target group. |
-| `nat-a1-vm`, `nat-b1-vm` | VMs with NAT in the `ru-central1-a` and `ru-central1-b` zones for routing traffic to Container Registry and Object Storage with translation of IP addresses of traffic sources and targets, as well as for routing the return traffic. | 
-| `pub-ip-a1`, `pub-ip-b1` | VM public IP addresses to which the VPC cloud network translates their internal IP addresses. | 
+| `nat-a1-vm`, `nat-f1-vm` | VMs with NAT in the `ru-central1-a` and `ru-central1-f` zones for routing traffic to Container Registry and Object Storage with translation of IP addresses of traffic sources and targets, as well as for routing the return traffic. | 
+| `pub-ip-a1`, `pub-ip-f1` | VM public IP addresses to which the VPC cloud network translates their internal IP addresses. | 
 | `DNS zones and A records` | The `storage.yandexcloud.net.` and `cr.yandex.` internal DNS zones in the `cr-vpc` network with `A` resource records mapping domain names to IP addresses of internal network load balancers. |
 | `test-registry` | Test registry in Container Registry. |
 | `container-registry-<registry_ID>` | Name of the Object Storage bucket for storing Docker images, where `<registry_ID>` is the registry ID. Container Registry automatically creates an Object Storage bucket for that registry. |
-| `cr-subnet-a`, `cr-subnet-b` | Cloud subnets to host NAT instances in the `ru-central1-a` and `ru-central1-b` zones. |
+| `cr-subnet-a`, `cr-subnet-f` | Cloud subnets to host NAT instances in the `ru-central1-a` and `ru-central1-f` zones. |
 | `test-cr-vm` | Test VM to verify access to Container Registry. |
 | `test-cr-subnet-a` | Cloud subnet to host the test VM. |
 
