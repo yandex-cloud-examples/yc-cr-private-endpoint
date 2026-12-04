@@ -15,8 +15,8 @@ variable "yc_availability_zones" {
   description = "List of Yandex Cloud availability zones for deploying NAT instances"
   default = [
     "ru-central1-a",
-    "ru-central1-b",
-    "ru-central1-d"
+    "ru-central1-d",
+    "ru-central1-f"
   ]
 }
 
